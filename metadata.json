@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 三国杀 (精简版)",
+  "description": "基于 Gemini 2.5 Flash 模型的 1v1 三国杀卡牌对战游戏。",
+  "requestFramePermissions": []
+}
